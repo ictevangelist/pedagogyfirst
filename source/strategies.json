@@ -221,9 +221,9 @@
         "cluster": "formats",
         "category": "Retrieval Formats",
         "title": "Concept Mapping from Memory",
-        "summary": "Karpicke and Blunt found concept mapping from memory outperformed re-reading for retention. Not just what students know but how ideas connect. Relational knowledge beats isolated facts.",
+        "summary": "Blunt and Karpicke found concept mapping from memory worked about as well as written recall. Not just what students know but how ideas connect. Relational knowledge beats isolated facts.",
         "tech": "mind-mapping or diagram tool",
-        "informed_by": "Karpicke & Blunt"
+        "informed_by": "Blunt & Karpicke"
       },
       {
         "number": "18",

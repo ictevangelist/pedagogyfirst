@@ -491,7 +491,7 @@
    "ref": "retrieval-practice/17-concept-mapping-from-memory",
    "slug": "concept-mapping-from-memory",
    "why": [
-    "The important part of this one is the from-memory bit. Concept mapping with the notes open is an organising task, and a perfectly good one, but concept mapping from memory is retrieval, and Karpicke and Blunt found it outperformed re-reading for retention.",
+    "The important part of this one is the from-memory bit. Concept mapping with the notes open is an organising task, and a perfectly good one, but concept mapping from memory is retrieval. Karpicke and Blunt (2011) had students map with the text open, and plain recall beat it. When Blunt and Karpicke (2014) had students map from memory instead, it did about as well as written recall.",
     "It also retrieves something a quiz rarely touches, which is the connections, so not just what students know but how the ideas relate to each other. As the card has it, relational knowledge beats isolated facts."
    ],
    "example": [
@@ -513,7 +513,7 @@
    ],
    "lenses": [],
    "stair": null,
-   "wider": "Karpicke and Blunt's study is the direct source here, and it belongs to the broader testing effect tradition established by Roediger and Karpicke."
+   "wider": "Blunt and Karpicke's 2014 study is the direct source here. It followed their 2011 study, where mapping with the text open lost out to recall, and both belong to the broader testing effect tradition established by Roediger and Karpicke."
   },
   {
    "ref": "retrieval-practice/18-retrieval-through-teaching",
