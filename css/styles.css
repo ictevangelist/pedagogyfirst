@@ -471,3 +471,4 @@ section.qa { padding-top: 2rem; }
 
 /* ---------- Little Books block on the home page ---------- */
 .books-img { display: block; width: 100%; height: auto; margin: 1.2rem 0 1.4rem; }
+#little-books { padding-bottom: 2.4rem; }

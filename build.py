@@ -1296,20 +1296,6 @@ def build_home():
   </div>
 </div>
 <main id="main">
-<section id="little-books" data-companion aria-labelledby="little-books-h">
-  <div class="wrap">
-    <p class="kicker">New: the 2027 Little Books</p>
-    <h2 id="little-books-h">Not sure what to type into AI to get a job&nbsp;done?</h2>
-    <img class="books-img" src="/assets/little-books-2027.jpg" width="1600" height="907" alt="The covers of the four Little Books of Generative AI Prompts, 2027 edition: for primary teachers, secondary teachers, school and trust leaders and support staff" decoding="async">
-    <p>Making good use of technology starts with understanding how to get the most out of the tools you’ve got. With AI, for most schools, that starts with understanding how to prompt the tools you have access to, mostly Microsoft Copilot and Google Gemini.</p>
-    <p>With these resources, you’ll learn how to prompt, what you can write and do to get the most out of these tools and, importantly, what to check for once it gives you its output. Pedagogy in, pedagogy out is a key part of this; understanding that if you put garbage in, you’ll likely get garbage out. Checking for bias is also key, as is making sure you use only those tools provisioned to you by your school.</p>
-    <p>At prompts.ictevangelist.com you’ll find more than 800 prompts to help you get started, alongside four little books, available both as a free PDF to download and, if you prefer, as a hard copy you can buy for yourself from Amazon. It’s a resource that has been many months in the making, so please make use of the 2027 Little Books of Generative AI Prompts and the website. I’d love to hear what you think of it.</p>
-    <p class="actions">
-      <a class="btn" href="https://prompts.ictevangelist.com/">Find a prompt</a>
-      <a class="btn btn-quiet" href="https://prompts.ictevangelist.com/printed-books/">See the paperbacks</a>
-    </p>
-  </div>
-</section>
 <section id="routes" data-companion aria-labelledby="routes-h">
   <div class="wrap">
     <p class="kicker">Where do you want to start?</p>
@@ -1348,6 +1334,20 @@ def build_home():
       <a class="btn btn-quiet" href="/download-resources/">Download resources</a>
     </p>
     <p class="fine">{e(f["cover"]["copyright"])}</p>
+  </div>
+</section>
+<section id="little-books" data-companion aria-labelledby="little-books-h">
+  <div class="wrap">
+    <p class="kicker">New: the 2027 Little Books</p>
+    <h2 id="little-books-h">Not sure what to type into AI to get a job&nbsp;done?</h2>
+    <img class="books-img" src="/assets/little-books-2027.jpg" width="1600" height="907" alt="The covers of the four Little Books of Generative AI Prompts, 2027 edition: for primary teachers, secondary teachers, school and trust leaders and support staff" decoding="async">
+    <p>Making good use of technology starts with understanding how to get the most out of the tools you’ve got. With AI, for most schools, that starts with understanding how to prompt the tools you have access to, mostly Microsoft Copilot and Google Gemini.</p>
+    <p>With these resources, you’ll learn how to prompt, what you can write and do to get the most out of these tools and, importantly, what to check for once it gives you its output. Pedagogy in, pedagogy out is a key part of this; understanding that if you put garbage in, you’ll likely get garbage out. Checking for bias is also key, as is making sure you use only those tools provisioned to you by your school.</p>
+    <p>At prompts.ictevangelist.com you’ll find more than 800 prompts to help you get started, alongside four little books, available both as a free PDF to download and, if you prefer, as a hard copy you can buy for yourself from Amazon. It’s a resource that has been many months in the making, so please make use of the 2027 Little Books of Generative AI Prompts and the website. I’d love to hear what you think of it.</p>
+    <p class="actions">
+      <a class="btn" href="https://prompts.ictevangelist.com/">Find a prompt</a>
+      <a class="btn btn-quiet" href="https://prompts.ictevangelist.com/printed-books/">See the paperbacks</a>
+    </p>
   </div>
 </section>
 </main>
